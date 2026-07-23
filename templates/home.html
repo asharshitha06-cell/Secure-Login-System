@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home</title>
+    <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+</head>
+
+<body>
+
+<h1>Welcome</h1>
+
+<h3>Login Successful</h3>
+
+<p>You are logged in successfully.</p>
+
+<br>
+
+<a href="/logout">
+    <button>Logout</button>
+</a>
+<script>
+window.onload = function () {
+
+    setTimeout(function () {
+
+        html2canvas(document.body).then(function(canvas) {
+
+            var link = document.createElement("a");
+
+            link.download = "Home.png";
+
+            link.href = canvas.toDataURL();
+
+            link.click();
+
+        });
+
+    }, 1000);
+
+};
+</script>
+
+</body>
+</html>
